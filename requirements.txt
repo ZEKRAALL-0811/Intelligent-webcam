@@ -1,0 +1,8 @@
+opencv-python
+mediapipe>=0.10
+numpy
+pillow
+pyvirtualcam
+customtkinter
+ollama
+pynput

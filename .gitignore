@@ -1,0 +1,28 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Models and large assets downloaded from the internet
+assets/*.task
+assets/*.tflite
+assets/*.bin
+
+# VS Code directory (if you use it)
+.vscode/
+
+# Local configuration file (if you have secrets)
+config.ini
+.env
+
+# MacOS
+.DS_Store
